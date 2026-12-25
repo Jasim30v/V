@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-25T03:28:23.563180+00:00",
-  "total_servers": 19,
-  "v2nodes": 19,
+  "last_updated": "2026-12-25T12:41:36.164076+00:00",
+  "total_servers": 20,
+  "v2nodes": 20,
   "exclave": 0,
-  "alive": 7,
+  "alive": 4,
   "by_protocol": {
-    "vmess": 7,
-    "ss": 3,
-    "vless": 5,
-    "trojan": 4
+    "ss": 2,
+    "vmess": 14,
+    "vless": 4
   }
 }
